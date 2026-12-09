@@ -37,6 +37,15 @@
 
 ---
 
+### 📊 GitHub Activity & Languages
+
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=rokonuzzamanremon03&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rokonuzzamanremon03&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+---
+
 ### 💡 Current Focus
 - Shipping lightweight desktop and mobile tools that solve everyday friction.
 - Exploring self-hosted infrastructure, networking, and AI-assisted product development.
