@@ -1,79 +1,64 @@
 <div align="center">
-  <svg width="100%" height="185" viewBox="0 0 860 185" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="panel" x1="0" y1="0" x2="860" y2="185" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stop-color="#07080C"/>
-        <stop offset="50%" stop-color="#0D111A"/>
-        <stop offset="100%" stop-color="#111622"/>
-      </linearGradient>
-      <radialGradient id="cyanGlow" cx="22%" cy="30%" r="50%">
-        <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
-        <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
-      </radialGradient>
-      <radialGradient id="violetGlow" cx="80%" cy="75%" r="50%">
-        <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15"/>
-        <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
-      </radialGradient>
-      <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-        <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
-      </pattern>
-    </defs>
-
-    <rect width="860" height="185" rx="16" fill="url(#panel)"/>
-    <rect width="860" height="185" rx="16" fill="url(#grid)"/>
-    <rect width="860" height="185" rx="16" fill="url(#cyanGlow)"/>
-    <rect width="860" height="185" rx="16" fill="url(#violetGlow)"/>
-    <rect x="0.75" y="0.75" width="858.5" height="183.5" rx="15.25" stroke="#232A3B" stroke-width="1.5"/>
-
-    <circle cx="44" cy="36" r="5" fill="#22D3EE"/>
-    <text x="58" y="40" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.5">SYSTEMS • UTILITIES • AUTOMATION</text>
-    <text x="816" y="40" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1">BD // UTC+6</text>
-
-    <line x1="40" y1="56" x2="820" y2="56" stroke="#1E2536" stroke-width="1"/>
-
-    <text x="430" y="102" text-anchor="middle" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="33" font-weight="700" letter-spacing="2.5">ROKON UZ ZAMAN REMON</text>
-    <text x="430" y="132" text-anchor="middle" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.5" letter-spacing="0.4">Crafting practical tools, local-first workflows &amp; programmable gateways</text>
-
-    <rect x="255" y="148" width="106" height="22" rx="11" fill="#0F172A" stroke="#1E293B"/>
-    <text x="308" y="163" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10.5">LOCAL-DROP</text>
-
-    <rect x="377" y="148" width="106" height="22" rx="11" fill="#0F172A" stroke="#1E293B"/>
-    <text x="430" y="163" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, monospace" font-size="10.5">POCKET-API</text>
-
-    <rect x="499" y="148" width="106" height="22" rx="11" fill="#0F172A" stroke="#1E293B"/>
-    <text x="552" y="163" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="10.5">CALL2UNLOCK</text>
-  </svg>
+  <img src="./banner.jpg" width="100%" alt="Rokon Uz Zaman Remon Banner" />
 </div>
-
-<br />
 
 <div align="center">
+  <br />
+  <a href="https://rokonuzzamanremon.me">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=%3E_+CRAFTING+CROSS-PLATFORM+UTILITIES+%26+APIS;%3E_+AUTOMATING+WORKFLOWS+%26+LOCAL-FIRST+SYSTEMS;%3E_+SHIPPING+MODERN+SOFTWARE+FROM+BANGLADESH" alt="Animated Typing Header" />
+  </a>
 
-| Core Build | Role &amp; Behavior | Stack |
-| :--- | :--- | :--- |
-| **[Local-Drop](https://github.com/rokonuzzamanremon03/Local-Drop)** | High-speed offline file transfer between Android &amp; Windows over local Wi-Fi without internet | `Flutter` `Dart` |
-| **[Pocket-API](https://github.com/rokonuzzamanremon03/Pocket-API)** | Turns an Android phone into a programmable SMS gateway with cloud &amp; web integration | `Next.js` `TypeScript` `Flutter` `Supabase` |
-| **[Call2Unlock](https://github.com/rokonuzzamanremon03/Call2Unlock)** | Automatically unlocks a Windows workstation when an authorized SIP call arrives | `C++` `Windows API` |
-
+  <p>
+    <a href="https://rokonuzzamanremon.me"><img src="https://img.shields.io/badge/PORTFOLIO-rokonuzzamanremon.me-090D16?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
+    <a href="https://t.me/rokonuzzamanremon03"><img src="https://img.shields.io/badge/TELEGRAM-@rokonuzzamanremon03-090D16?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram" /></a>
+    <a href="https://g.dev/rokonuzzamanremon03"><img src="https://img.shields.io/badge/GOOGLE_DEV-Profile-090D16?style=for-the-badge&logo=google&logoColor=818CF8" alt="Google Dev" /></a>
+  </p>
 </div>
 
-<br />
+---
+
+### ⚡ Flagship Builds
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4 align="center">📡 <a href="https://github.com/rokonuzzamanremon03/Local-Drop">Local-Drop</a></h4>
+      <p align="center">High-speed offline file transfer between Android &amp; Windows over local Wi-Fi—zero internet needed.</p>
+      <p align="center"><code>Flutter</code> • <code>Dart</code> • <code>LAN</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h4 align="center">📲 <a href="https://github.com/rokonuzzamanremon03/Pocket-API">Pocket-API</a></h4>
+      <p align="center">Turns an Android device into a programmable SMS gateway with full cloud &amp; web integration.</p>
+      <p align="center"><code>Next.js</code> • <code>TypeScript</code> • <code>Supabase</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h4 align="center">🔓 <a href="https://github.com/rokonuzzamanremon03/Call2Unlock">Call2Unlock</a></h4>
+      <p align="center">Automatically unlocks a Windows workstation upon receiving an authorized incoming SIP call.</p>
+      <p align="center"><code>C++</code> • <code>Windows API</code> • <code>SIP</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🧩 Core Ecosystem
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,nextjs,ts,react,nodejs,supabase,prisma,cpp,powershell,linux,cloudflare,git,github&theme=dark&perline=7" alt="Tech Ecosystem" />
+</div>
+
+---
+
+### 🐍 Live Contribution Telemetry
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rokonuzzamanremon03/rokonuzzamanremon03/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rokonuzzamanremon03/rokonuzzamanremon03/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/rokonuzzamanremon03/rokonuzzamanremon03/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/rokonuzzamanremon03/rokonuzzamanremon03/output/github-contribution-grid-snake.svg" />
   </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <sub>
-    <a href="https://rokonuzzamanremon.me">rokonuzzamanremon.me</a> ·
-    <a href="https://t.me/rokonuzzamanremon03">Telegram</a> ·
-    <a href="https://g.dev/rokonuzzamanremon03">Google Dev</a> ·
-    Built with focus in Bangladesh
-  </sub>
+  <br /><br />
+  <img src="https://streak-stats.demolab.com/?user=rokonuzzamanremon03&theme=tokyonight&hide_border=true&background=090D16&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rokonuzzamanremon03&theme=tokyo-night&hide_border=true&area=true&bg_color=090D16&color=38BDF8&line=818CF8&point=F8FAFC" width="100%" alt="Activity Graph" />
 </div>
