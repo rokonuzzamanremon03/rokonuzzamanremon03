@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Rokon Uz Zaman Remon 👋
-
-**Building practical cross-platform utilities, APIs, and workflow automation tools.**
+<a href="https://rokonuzzamanremon.me">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Rokon+Uz+Zaman+Remon+%F0%9F%91%8B;Cross-Platform+Utilities+%26+APIs;Workflow+Automation+%26+Self-Hosted+Tools;Building+Practical+Software+Solutions" alt="Typing SVG" />
+</a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rokonuzzamanremon.me-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://rokonuzzamanremon.me)
 [![Telegram](https://img.shields.io/badge/Telegram-@rokonuzzamanremon03-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rokonuzzamanremon03)
