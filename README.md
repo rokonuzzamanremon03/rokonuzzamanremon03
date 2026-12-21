@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Rokon Uz Zaman Remon, building tools that connect phones and PCs">
+<img src="assets/hero.svg" width="100%" alt="Rokon Uz Zaman Remon, developer from Bangladesh">
 
 <p align="center">
   <a href="https://rokonuzzamanremon.me">Portfolio</a> &nbsp;|&nbsp;
@@ -8,11 +8,9 @@
   <a href="https://g.dev/rokonuzzamanremon03">Google Developer</a>
 </p>
 
-### What I'm building
+### About me
 
-<a href="https://github.com/rokonuzzamanremon03/Local-Drop"><img src="assets/local-drop.svg" width="100%" alt="Local-Drop: offline file transfer between Android and Windows"></a>
-<a href="https://github.com/rokonuzzamanremon03/Pocket-API"><img src="assets/pocket-api.svg" width="100%" alt="Pocket-API: Android SMS gateway"></a>
-<a href="https://github.com/rokonuzzamanremon03/Call2Unlock"><img src="assets/call2unlock.svg" width="100%" alt="Call2Unlock: unlock Windows with an authorized SIP call"></a>
+I like building things that solve everyday problems: apps, APIs and automation. I'm always learning, and always making something new.
 
 ### Tools I use
 
